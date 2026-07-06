@@ -44,10 +44,8 @@ print(bang_thong_ke)
 print("===================")
 
 thang12 = df[df["Thang"] == 12].groupby("Nam").size()
-
 print(thang12)
 thang12.plot(kind="bar", figsize=(8, 5))
-
 plt.xlabel("Năm")
 plt.ylabel("Số lượng sinh tháng 12")
 plt.title("Số lượng sinh tháng 12 theo từng năm")
